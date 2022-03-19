@@ -1,5 +1,7 @@
 # Alpha Clouds Renderer
 
+![clouds_example](https://github.com/pettersilie/my_blender_helpers/blob/docu/docu_images/clouds_example.png?raw=true)
+
 ## Introduction
 
 

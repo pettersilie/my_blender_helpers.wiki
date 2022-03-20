@@ -16,9 +16,11 @@ I implemented my helpers for Blender 3.1.0 or higher. I have not tested the tool
 You will need a few plugins activated to run my tools. All needed plugins are currently delivered with blender. You do not need to download anything.
 Plugins needed:
 * Add Curve: Sapling Tree Gen
-* 
+* Import-Export: Import Images as Planes
 
 ## Installation
-Currently I do not provide a ZIP-File which you can install. But it 
+Currently I do not provide a ZIP-File which you can install. But you can use it anyway. Just clone the repo to the following path: <BLENDER-INSTALL-DIR>/3.1/scripts/addons
+Then you can activate the addon in your preferences. Search for "helpers"
 
-To be continued...
+See Docu for more information:
+[Alphaclouds Renderer](https://github.com/pettersilie/my_blender_helpers/wiki/Alphaclouds-Renderer)

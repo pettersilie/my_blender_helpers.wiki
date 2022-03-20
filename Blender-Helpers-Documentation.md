@@ -19,7 +19,7 @@ Plugins needed:
 * Import-Export: Import Images as Planes
 
 ## Installation
-Currently I do not provide a ZIP-File which you can install. But you can use it anyway. Just clone the repo to the following path: <BLENDER-INSTALL-DIR>/3.1/scripts/addons
+Currently I do not provide a ZIP-File which you can install. But you can use it anyway. Just clone the repo to the following path: "BLENDER-INSTALL-DIR"/3.1/scripts/addons
 Then you can activate the addon in your preferences. Search for "helpers"
 
 See Docu for more information:

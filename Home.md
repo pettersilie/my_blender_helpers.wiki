@@ -1,1 +1,1 @@
-Welcome to the my_blender_helpers wiki!
+See: [Docu](https://github.com/pettersilie/my_blender_helpers/wiki/Blender-Helpers-Documentation)

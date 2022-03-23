@@ -5,7 +5,7 @@
 ## Introduction
 
 Normally clouds are generated with volumes, but volumes are pretty expensive to render concerning GPU/CPU. It is really cheaper to use images. Lots of images. See example above.
-The Cloud Renderer Part of my helpers do generate cloud transparent images which can be used later by the Cloud Inserter part. I used this function to animate a camera fly through clouds. 
+The Cloud Renderer Part of my helpers does generate transparent cloud images which can be used later by the Cloud Inserter part. I used this function to animate a camera fly through clouds. 
 
 ## What it does
 The Cloud Renderer Scriptings are generating Metaballs randomly and then converting them to volume. The result can be rendered and saved somewhere on your hard drive. 

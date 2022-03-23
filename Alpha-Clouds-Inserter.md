@@ -17,6 +17,8 @@ The following parameters are available:
 
 | Parameter | Description |
 | --------- | ----------- |
+| ImageDir | Specifies the directory where the cloud images do reside.  |
+| Delete Current Clouds | Yes: Delete all clouds inside the "clouds" collection before inserting new images. Can be useful if you first want to try a few settings. |
 | Area X From/To | Specifies the lower and upper point on the x axis from worlds origin where clouds will be inserted to. Unit is meters.  |
 | Area Y From/To | Specifies the lower and upper point on the y axis from worlds origin where clouds will be inserted to. Unit is meters. |
 | Area Z From/To | Specifies the lower and upper point on the z axis from worlds origin where clouds will be inserted to. Unit is meters |

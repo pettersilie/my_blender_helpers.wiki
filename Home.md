@@ -1,1 +1,2 @@
 Welcome to the my_blender_helpers wiki!
+![](https://github.com/pettersilie/my_blender_helpers/raw/docu/docu_images/clouds_example.png?raw=true)
